@@ -1,0 +1,8 @@
+{
+  "name": "Vigilância Dengue",
+  "description": "Aplicativo de monitoramento e combate à dengue para agentes de campo e analistas.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
